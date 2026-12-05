@@ -2,7 +2,14 @@
 
 A [Homebridge](https://homebridge.io) plugin that brings Wyze devices into Apple's Home app. Wyze does not support HomeKit on its own, so this is how cameras, locks, plugs, lights, thermostats and sensors get there.
 
-> **2.0 is in beta.** Install it with `npm install homebridge-wyze-smart-home@beta`, or pick the beta in the Homebridge UI. A plain install still gives the stable 0.5.x line. We want to release 2.0 soon and need help from users to get there: try it, and tell us what works and what does not.
+> **2.0 is in beta.** Install it with `npm install homebridge-wyze-smart-home@beta`. A plain install still gives the stable 0.5.x line. We want to release 2.0 soon and need help from users to get there: try it, and tell us what works and what does not.
+
+## New here?
+
+- **[Getting started](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/wiki/Getting-Started)**: what you need, how to install it, and the four settings to fill in.
+- **[Upgrading to 2.0](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/wiki/Upgrading-to-2.0)**: read this before moving from 0.5.x or an earlier beta. A camera's Privacy switch now means the opposite.
+- **[Cameras: sensors, night vision and the test page](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/wiki/Cameras-Sensors-and-Night-Vision)**: what a camera gets in HomeKit and how to tune it.
+- **[Configuration reference](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/wiki/Configuration-Reference)**: the new 2.0 settings and where the rest are documented.
 
 ## Something is wrong? Start here
 
@@ -20,10 +27,10 @@ These pages live in the wiki of [`wyze-api`](https://github.com/wyze-smart-home/
 - [Supported devices](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#supported-devices) and [not yet supported](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#not-yet-supported)
 - [Configuration](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#configuration): every setting and its default
 - [Cameras and doorbells](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#cameras-and-doorbells)
-- [Upgrading](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#upgrading): read this before moving from 0.5.x to 2.0, since a few things changed (for example, a camera's Privacy switch now means "camera off")
+- [Upgrading](https://github.com/wyze-smart-home/homebridge-wyze-smart-home#upgrading)
 
 ## Help us test
 
-- Report what works, what partly works and what does not on your devices with the [device form](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/issues/new?template=new-device.yml). It takes the details we need without your private information.
-- Found a bug? Use the [bug form](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/issues/new?template=bug-report.yml).
+- Report what works, what partly works and what does not on your devices with the [device form](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/issues/new?template=new-device.yml&origin=wiki). It takes the details we need without your private information.
+- Found a bug? Use the [bug form](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/issues/new?template=bug-report.yml&origin=wiki).
 - Questions and ideas: [Discussions](https://github.com/wyze-smart-home/homebridge-wyze-smart-home/discussions) or the [Homebridge Discord](https://discord.gg/Mjkpq2x9).
